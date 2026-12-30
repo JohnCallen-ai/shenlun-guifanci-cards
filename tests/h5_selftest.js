@@ -2,7 +2,7 @@ const fs = require('fs');
 const vm = require('vm');
 const path = require('path');
 
-const base = 'E:/桌面/申论/规范词抽卡';
+const base = path.resolve(__dirname, '..');
 const appJs = fs.readFileSync(path.join(base, 'fpk/com.shenlun.cards/app/ui/app.js'), 'utf8');
 const libJson = JSON.parse(fs.readFileSync(path.join(base, 'data/library.json'), 'utf8'));
 

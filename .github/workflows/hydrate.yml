@@ -28,6 +28,17 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin main
+          git pull --rebase origin main
           git add -A -f
           git commit -m "Add full source, word library, screenshots and builds" || true
-          git push
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git pull --rebase origin main
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push rejected; retrying ($attempt/5)..."
+            sleep 5
+          done
+          exit 1
