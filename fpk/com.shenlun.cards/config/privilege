@@ -1,0 +1,7 @@
+{
+  "defaults": {
+    "run-as": "package"
+  },
+  "username": "shenluncards",
+  "groupname": "shenluncards"
+}

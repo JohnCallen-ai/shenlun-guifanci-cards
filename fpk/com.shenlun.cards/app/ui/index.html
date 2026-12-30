@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>申论规范词 · 词卡图鉴</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <div class="brand">
+      <div class="seal">规</div>
+      <div>
+        <h1>申论规范词 · 词卡图鉴</h1>
+        <p class="sub">1795 张规范词卡 · 709 组材料改写对照</p>
+      </div>
+    </div>
+    <div class="stats" id="stats"></div>
+  </header>
+  <nav class="tabs" id="tabs">
+    <button data-tab="draw" class="tab active">抽卡</button>
+    <button data-tab="gallery" class="tab">图鉴</button>
+    <button data-tab="quiz" class="tab">词义速配</button>
+    <button data-tab="rewrite" class="tab">材料改写</button>
+    <button data-tab="custom" class="tab">我的词库</button>
+  </nav>
+  <main id="view"></main>
+</div>
+<div id="modal" class="modal hidden"><div class="modal-box" id="modalBody"></div></div>
+<div id="toast" class="toast"></div>
+<input type="file" id="fileLib" accept=".json,application/json" hidden>
+<input type="file" id="fileSave" accept=".json,application/json" hidden>
+<script src="app.js"></script>
+</body>
+</html>

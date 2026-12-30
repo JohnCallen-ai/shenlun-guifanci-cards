@@ -1,0 +1,16 @@
+appname=com.shenlun.cards
+version=1.0.0
+display_name=申论规范词抽卡
+desc=申论规范词词卡图鉴与抽卡学习应用：1795 张规范词卡、709 组材料改写对照，支持日课包、主题包、新词包、图鉴合成、词义速配、材料改写与自定义词库。
+platform=all
+source=thirdparty
+maintainer=Shenlun Cards
+distributor=Shenlun Cards
+service_port=8787
+checkport=true
+os_min_version=0.9.0
+desktop_uidir=ui
+desktop_applaunchname=com.shenlun.cards.main
+ctl_stop=true
+install_type=
+changelog=首个版本：1795 张规范词卡与 709 组材料改写题库。
