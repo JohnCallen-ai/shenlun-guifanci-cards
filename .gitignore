@@ -1,0 +1,18 @@
+# 构建工具与缓存（体积大，不入库）
+tools/
+android/build/
+android/assets/library.json
+fpk/com.shenlun.cards/app/ui/library.json
+fpk/**/__pycache__/
+
+# 编译产物
+*.exe
+*.apk
+*.fpk
+tests/selftest.exe
+
+# 临时文件
+*.log
+*.tmp
+.DS_Store
+node_modules/
