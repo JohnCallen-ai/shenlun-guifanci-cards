@@ -13,16 +13,16 @@
 
 | 文件 | 大小 | 说明 |
 | --- | --- | --- |
-| `规范词抽卡.exe` | 约 1.5 MB | Windows 单文件 exe，需系统安装 Microsoft Edge WebView2 Runtime（Win10/11 一般已自带） |
-| `规范词抽卡.apk` | 约 204 KB | Android 6.0+，debug 签名，仅本地安装测试 |
-| `规范词抽卡.fpk` | 约 238 KB | fnOS 本地调试包，未签名 |
+| `shenlun-cards-v2.0.0-windows.exe` | 约 1.5 MB | Windows 单文件 exe，需系统安装 Microsoft Edge WebView2 Runtime（Win10/11 一般已自带） |
+| `shenlun-cards-v2.0.0-android.apk` | 约 204 KB | Android 6.0+，debug 签名，仅本地安装测试 |
+| `shenlun-cards-v2.0.0-fnos.fpk` | 约 238 KB | fnOS 本地调试包，未签名 |
 
 ## SHA256
 
 ```text
-6C11357794AC7E328A2FCAE2F16BD27CBB5EE241F5438432B6612DC81C9EC0D0  规范词抽卡.exe
-8E3306919BA90E6002A9B53FDD403AD69BBF8F6F754968E10C63CBCB214414B3  规范词抽卡.apk
-78D4F03B6147A0A93FC028E57505D8BA3E0AF53DF718AC944C71781896EC47E2  规范词抽卡.fpk
+6C11357794AC7E328A2FCAE2F16BD27CBB5EE241F5438432B6612DC81C9EC0D0  shenlun-cards-v2.0.0-windows.exe
+8E3306919BA90E6002A9B53FDD403AD69BBF8F6F754968E10C63CBCB214414B3  shenlun-cards-v2.0.0-android.apk
+78D4F03B6147A0A93FC028E57505D8BA3E0AF53DF718AC944C71781896EC47E2  shenlun-cards-v2.0.0-fnos.fpk
 ```
 
 ## 验收说明

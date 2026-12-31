@@ -17,7 +17,8 @@
 ## 下载
 
 - GitHub Releases（Windows exe / Android APK / fnOS FPK）：<https://github.com/JohnCallen-ai/shenlun-guifanci-cards/releases/latest>
-- 仓库内 `dist/` 同步存放三端构建产物。
+- Release 下载文件名：`shenlun-cards-v2.0.0-windows.exe` / `shenlun-cards-v2.0.0-android.apk` / `shenlun-cards-v2.0.0-fnos.fpk`
+- 仓库内 `dist/` 同步存放三端构建产物（中文文件名）。
 
 ## 当前版本要点
 
