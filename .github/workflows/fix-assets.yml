@@ -1,0 +1,53 @@
+name: Fix release asset names
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/fix-assets.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Re-upload assets with ASCII names and update notes
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          gh release delete-asset v2.0.0 default.exe -y || true
+          gh release delete-asset v2.0.0 default.apk -y || true
+          gh release delete-asset v2.0.0 default.fpk -y || true
+          cp 'dist/规范词抽卡.exe' shenlun-cards-v2.0.0-windows.exe
+          cp 'dist/规范词抽卡.apk' shenlun-cards-v2.0.0-android.apk
+          cp 'dist/规范词抽卡.fpk' shenlun-cards-v2.0.0-fnos.fpk
+          gh release upload v2.0.0 shenlun-cards-v2.0.0-windows.exe shenlun-cards-v2.0.0-android.apk shenlun-cards-v2.0.0-fnos.fpk --clobber
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path('RELEASE_NOTES.md')
+          s = p.read_text(encoding='utf-8')
+          s = s.replace('| `规范词抽卡.exe` |', '| `shenlun-cards-v2.0.0-windows.exe` |')
+          s = s.replace('| `规范词抽卡.apk` |', '| `shenlun-cards-v2.0.0-android.apk` |')
+          s = s.replace('| `规范词抽卡.fpk` |', '| `shenlun-cards-v2.0.0-fnos.fpk` |')
+          s = s.replace('  规范词抽卡.exe', '  shenlun-cards-v2.0.0-windows.exe').replace('  规范词抽卡.apk', '  shenlun-cards-v2.0.0-android.apk').replace('  规范词抽卡.fpk', '  shenlun-cards-v2.0.0-fnos.fpk')
+          p.write_text(s, encoding='utf-8')
+          p = Path('README.md')
+          s = p.read_text(encoding='utf-8')
+          old = '- 仓库内 `dist/` 同步存放三端构建产物。'
+          new = '- Release 下载文件名：`shenlun-cards-v2.0.0-windows.exe` / `shenlun-cards-v2.0.0-android.apk` / `shenlun-cards-v2.0.0-fnos.fpk`\n- 仓库内 `dist/` 同步存放三端构建产物（中文文件名）。'
+          if old in s:
+              s = s.replace(old, new)
+              p.write_text(s, encoding='utf-8')
+          PY
+          gh release edit v2.0.0 --notes-file RELEASE_NOTES.md
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm --unmatch .github/workflows/fix-assets.yml 2>/dev/null || git rm --ignore-unmatch .github/workflows/fix-assets.yml
+          git add README.md RELEASE_NOTES.md
+          git commit -m "Rename GitHub release assets to ASCII filenames" || true
+          git push origin HEAD:main
