@@ -1,0 +1,2409 @@
+{
+  "meta": {
+    "date": "2026-12-31",
+    "total": 300,
+    "note": "题号 → 用法卡（考点词）。一卡一题，300 张卡各出现且仅出现 1 次。"
+  },
+  "items": [
+    {
+      "id": "A1",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "产业升级",
+      "domain": "经济发展",
+      "role": "对策"
+    },
+    {
+      "id": "A2",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "提质升级",
+      "domain": "经济发展",
+      "role": "对策"
+    },
+    {
+      "id": "A3",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "技能培训",
+      "domain": "经济发展",
+      "role": "对策"
+    },
+    {
+      "id": "A4",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "绿色转型",
+      "domain": "经济发展",
+      "role": "对策"
+    },
+    {
+      "id": "A5",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "业态创新",
+      "domain": "经济发展",
+      "role": "对策"
+    },
+    {
+      "id": "A6",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "开放合作",
+      "domain": "经济发展",
+      "role": "对策"
+    },
+    {
+      "id": "A7",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "延链补链",
+      "domain": "经济发展",
+      "role": "对策"
+    },
+    {
+      "id": "A8",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "延伸产业链",
+      "domain": "经济发展",
+      "role": "对策"
+    },
+    {
+      "id": "A9",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "供应链金融",
+      "domain": "经济发展",
+      "role": "对策"
+    },
+    {
+      "id": "A10",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "返乡创业",
+      "domain": "经济发展",
+      "role": "对策"
+    },
+    {
+      "id": "A11",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "交旅融合",
+      "domain": "经济发展",
+      "role": "对策"
+    },
+    {
+      "id": "A12",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "优化营商环境",
+      "domain": "政府治理",
+      "role": "对策"
+    },
+    {
+      "id": "A13",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "科学应急",
+      "domain": "政府治理",
+      "role": "理念"
+    },
+    {
+      "id": "A14",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "全链条监管",
+      "domain": "政府治理",
+      "role": "对策"
+    },
+    {
+      "id": "A15",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "并联审批",
+      "domain": "政府治理",
+      "role": "对策"
+    },
+    {
+      "id": "A16",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "数据治理",
+      "domain": "政府治理",
+      "role": "对策"
+    },
+    {
+      "id": "A17",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "群防群治",
+      "domain": "政府治理",
+      "role": "对策"
+    },
+    {
+      "id": "A18",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "政策统筹",
+      "domain": "政府治理",
+      "role": "对策"
+    },
+    {
+      "id": "A19",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "源头治理",
+      "domain": "政府治理",
+      "role": "对策"
+    },
+    {
+      "id": "A20",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "动态管理",
+      "domain": "政府治理",
+      "role": "对策"
+    },
+    {
+      "id": "A21",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "改进行政执法",
+      "domain": "政府治理",
+      "role": "对策"
+    },
+    {
+      "id": "A22",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "智慧安全监管",
+      "domain": "政府治理",
+      "role": "对策"
+    },
+    {
+      "id": "A23",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "压实主体责任",
+      "domain": "政府治理",
+      "role": "对策"
+    },
+    {
+      "id": "A24",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "协同监管",
+      "domain": "政府治理",
+      "role": "对策"
+    },
+    {
+      "id": "A25",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "制度创新",
+      "domain": "政府治理",
+      "role": "对策"
+    },
+    {
+      "id": "A26",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "协同作战",
+      "domain": "政府治理",
+      "role": "对策"
+    },
+    {
+      "id": "A27",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "机制创新",
+      "domain": "政府治理",
+      "role": "对策"
+    },
+    {
+      "id": "A28",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "责任倒查",
+      "domain": "政府治理",
+      "role": "对策"
+    },
+    {
+      "id": "A29",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "乡村振兴",
+      "domain": "基层治理",
+      "role": "对策"
+    },
+    {
+      "id": "A30",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "提质改造",
+      "domain": "基层治理",
+      "role": "对策"
+    },
+    {
+      "id": "A31",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "风险预警",
+      "domain": "基层治理",
+      "role": "对策"
+    },
+    {
+      "id": "A32",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "征求意见",
+      "domain": "基层治理",
+      "role": "对策"
+    },
+    {
+      "id": "A33",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "传技带教",
+      "domain": "基层治理",
+      "role": "对策"
+    },
+    {
+      "id": "A34",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "分级管理",
+      "domain": "民生保障",
+      "role": "对策"
+    },
+    {
+      "id": "A35",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "以人民为中心",
+      "domain": "民生保障",
+      "role": "理念"
+    },
+    {
+      "id": "A36",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "健康影响评估",
+      "domain": "民生保障",
+      "role": "对策"
+    },
+    {
+      "id": "A37",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "公立医院改革",
+      "domain": "民生保障",
+      "role": "对策"
+    },
+    {
+      "id": "A38",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "群众主体地位",
+      "domain": "民生保障",
+      "role": "理念"
+    },
+    {
+      "id": "A39",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "劳动权益保障",
+      "domain": "民生保障",
+      "role": "对策"
+    },
+    {
+      "id": "A40",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "责任意识",
+      "domain": "民生保障",
+      "role": "理念"
+    },
+    {
+      "id": "A41",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "优化民生服务",
+      "domain": "民生保障",
+      "role": "对策"
+    },
+    {
+      "id": "A42",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "素质教育",
+      "domain": "民生保障",
+      "role": "理念"
+    },
+    {
+      "id": "A43",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "韧性理念",
+      "domain": "城乡发展",
+      "role": "理念"
+    },
+    {
+      "id": "A44",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "存量盘活",
+      "domain": "城乡发展",
+      "role": "对策"
+    },
+    {
+      "id": "A45",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "基础设施建设",
+      "domain": "城乡发展",
+      "role": "对策"
+    },
+    {
+      "id": "A46",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "提高准入门槛",
+      "domain": "城乡发展",
+      "role": "对策"
+    },
+    {
+      "id": "A47",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "文化自信",
+      "domain": "文化建设",
+      "role": "理念"
+    },
+    {
+      "id": "A48",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "人类命运共同体",
+      "domain": "文化建设",
+      "role": "理念"
+    },
+    {
+      "id": "A49",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "经世致用",
+      "domain": "文化建设",
+      "role": "理念"
+    },
+    {
+      "id": "A50",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "价值塑造",
+      "domain": "文化建设",
+      "role": "理念"
+    },
+    {
+      "id": "A51",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "职普融通",
+      "domain": "文化建设",
+      "role": "对策"
+    },
+    {
+      "id": "A52",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "文明互鉴",
+      "domain": "文化建设",
+      "role": "理念"
+    },
+    {
+      "id": "A53",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "长征精神",
+      "domain": "文化建设",
+      "role": "理念"
+    },
+    {
+      "id": "A54",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "坚定理想信念",
+      "domain": "文化建设",
+      "role": "理念"
+    },
+    {
+      "id": "A55",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "监测评估",
+      "domain": "科技创新",
+      "role": "对策"
+    },
+    {
+      "id": "A56",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "合作共赢",
+      "domain": "科技创新",
+      "role": "理念"
+    },
+    {
+      "id": "A57",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "供需匹配",
+      "domain": "科技创新",
+      "role": "对策"
+    },
+    {
+      "id": "A58",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "技术攻关",
+      "domain": "科技创新",
+      "role": "对策"
+    },
+    {
+      "id": "A59",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "改革创新",
+      "domain": "科技创新",
+      "role": "理念"
+    },
+    {
+      "id": "A60",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "数字化转型",
+      "domain": "科技创新",
+      "role": "对策"
+    },
+    {
+      "id": "A61",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "补齐短板",
+      "domain": "科技创新",
+      "role": "对策"
+    },
+    {
+      "id": "A62",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "资源整合",
+      "domain": "科技创新",
+      "role": "对策"
+    },
+    {
+      "id": "A63",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "自主创新",
+      "domain": "科技创新",
+      "role": "理念"
+    },
+    {
+      "id": "A64",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "一站式办理",
+      "domain": "法治建设",
+      "role": "对策"
+    },
+    {
+      "id": "A65",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "精准普法",
+      "domain": "法治建设",
+      "role": "对策"
+    },
+    {
+      "id": "A66",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "资源转化",
+      "domain": "生态文明",
+      "role": "对策"
+    },
+    {
+      "id": "A67",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "生态修复",
+      "domain": "生态文明",
+      "role": "对策"
+    },
+    {
+      "id": "A68",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "绿色防控",
+      "domain": "生态文明",
+      "role": "对策"
+    },
+    {
+      "id": "A69",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "绿色出行",
+      "domain": "生态文明",
+      "role": "理念"
+    },
+    {
+      "id": "A70",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "严管厚爱",
+      "domain": "党建作风",
+      "role": "理念"
+    },
+    {
+      "id": "A71",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "正风肃纪",
+      "domain": "党建作风",
+      "role": "对策"
+    },
+    {
+      "id": "A72",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "平易近人",
+      "domain": "思想认识",
+      "role": "理念"
+    },
+    {
+      "id": "A73",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "提升素质",
+      "domain": "思想认识",
+      "role": "对策"
+    },
+    {
+      "id": "A74",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "因地制宜",
+      "domain": "综合",
+      "role": "理念"
+    },
+    {
+      "id": "A75",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "协同发力",
+      "domain": "综合",
+      "role": "对策"
+    },
+    {
+      "id": "A76",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "闭环管理",
+      "domain": "综合",
+      "role": "对策"
+    },
+    {
+      "id": "A77",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "利益联结机制",
+      "domain": "综合",
+      "role": "对策"
+    },
+    {
+      "id": "A78",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "精深加工",
+      "domain": "综合",
+      "role": "对策"
+    },
+    {
+      "id": "A79",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "容缺受理",
+      "domain": "综合",
+      "role": "对策"
+    },
+    {
+      "id": "A80",
+      "type": "改稿升格",
+      "mode": "single",
+      "card_term": "降本增效",
+      "domain": "综合",
+      "role": "对策"
+    },
+    {
+      "id": "B1",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "文旅融合",
+      "domain": "经济发展",
+      "role": "对策"
+    },
+    {
+      "id": "B2",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "扩大内需",
+      "domain": "经济发展",
+      "role": "对策"
+    },
+    {
+      "id": "B3",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "县域经济",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "B4",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "沉浸式体验",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "B5",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "低空经济",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "B6",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "数字经济",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "B7",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "跨境电商",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "B8",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "创新联合体",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "B9",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "实体经济",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "B10",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "特色产业",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "B11",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "供需对接",
+      "domain": "经济发展",
+      "role": "对策"
+    },
+    {
+      "id": "B12",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "制度型开放",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "B13",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "资产盘活整合",
+      "domain": "经济发展",
+      "role": "对策"
+    },
+    {
+      "id": "B14",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "专精特新",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "B15",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "产业链",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "B16",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "新动能",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "B17",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "国内国际双循环",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "B18",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "银发经济",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "B19",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "中试平台",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "B20",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "以旧换新",
+      "domain": "经济发展",
+      "role": "对策"
+    },
+    {
+      "id": "B21",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "全球治理",
+      "domain": "政府治理",
+      "role": "概念"
+    },
+    {
+      "id": "B22",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "社会治理",
+      "domain": "政府治理",
+      "role": "概念"
+    },
+    {
+      "id": "B23",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "源头防控",
+      "domain": "政府治理",
+      "role": "对策"
+    },
+    {
+      "id": "B24",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "协商议事",
+      "domain": "政府治理",
+      "role": "概念"
+    },
+    {
+      "id": "B25",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "问题清单",
+      "domain": "政府治理",
+      "role": "概念"
+    },
+    {
+      "id": "B26",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "场景创新应用",
+      "domain": "政府治理",
+      "role": "对策"
+    },
+    {
+      "id": "B27",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "防抗救一体",
+      "domain": "政府治理",
+      "role": "概念"
+    },
+    {
+      "id": "B28",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "协同推进",
+      "domain": "政府治理",
+      "role": "对策"
+    },
+    {
+      "id": "B29",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "行政执法监督",
+      "domain": "政府治理",
+      "role": "概念"
+    },
+    {
+      "id": "B30",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "主体责任",
+      "domain": "政府治理",
+      "role": "概念"
+    },
+    {
+      "id": "B31",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "举一反三",
+      "domain": "政府治理",
+      "role": "对策"
+    },
+    {
+      "id": "B32",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "欠薪治理",
+      "domain": "政府治理",
+      "role": "对策"
+    },
+    {
+      "id": "B33",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "乡村全面振兴",
+      "domain": "基层治理",
+      "role": "对策"
+    },
+    {
+      "id": "B34",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "千万工程",
+      "domain": "基层治理",
+      "role": "概念"
+    },
+    {
+      "id": "B35",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "志愿服务",
+      "domain": "基层治理",
+      "role": "概念"
+    },
+    {
+      "id": "B36",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "标准化建设",
+      "domain": "基层治理",
+      "role": "对策"
+    },
+    {
+      "id": "B37",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "最后一公里",
+      "domain": "基层治理",
+      "role": "概念"
+    },
+    {
+      "id": "B38",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "普惠托育",
+      "domain": "基层治理",
+      "role": "对策"
+    },
+    {
+      "id": "B39",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "良性循环",
+      "domain": "基层治理",
+      "role": "概念"
+    },
+    {
+      "id": "B40",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "集体经济",
+      "domain": "基层治理",
+      "role": "概念"
+    },
+    {
+      "id": "B41",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "四好农村路",
+      "domain": "基层治理",
+      "role": "概念"
+    },
+    {
+      "id": "B42",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "兜底保障",
+      "domain": "民生保障",
+      "role": "对策"
+    },
+    {
+      "id": "B43",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "医防融合",
+      "domain": "民生保障",
+      "role": "概念"
+    },
+    {
+      "id": "B44",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "明厨亮灶",
+      "domain": "民生保障",
+      "role": "对策"
+    },
+    {
+      "id": "B45",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "委托照护",
+      "domain": "民生保障",
+      "role": "概念"
+    },
+    {
+      "id": "B46",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "医疗质量控制",
+      "domain": "民生保障",
+      "role": "对策"
+    },
+    {
+      "id": "B47",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "分级诊疗",
+      "domain": "民生保障",
+      "role": "对策"
+    },
+    {
+      "id": "B48",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "城市更新",
+      "domain": "城乡发展",
+      "role": "对策"
+    },
+    {
+      "id": "B49",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "多点支撑",
+      "domain": "城乡发展",
+      "role": "概念"
+    },
+    {
+      "id": "B50",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "规划衔接",
+      "domain": "城乡发展",
+      "role": "对策"
+    },
+    {
+      "id": "B51",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "四网融合",
+      "domain": "城乡发展",
+      "role": "对策"
+    },
+    {
+      "id": "B52",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "人才队伍建设",
+      "domain": "城乡发展",
+      "role": "对策"
+    },
+    {
+      "id": "B53",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "盘活土地资源",
+      "domain": "城乡发展",
+      "role": "对策"
+    },
+    {
+      "id": "B54",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "资源优势",
+      "domain": "城乡发展",
+      "role": "概念"
+    },
+    {
+      "id": "B55",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "安全应急文化",
+      "domain": "文化建设",
+      "role": "概念"
+    },
+    {
+      "id": "B56",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "移风易俗",
+      "domain": "文化建设",
+      "role": "对策"
+    },
+    {
+      "id": "B57",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "文化保护",
+      "domain": "文化建设",
+      "role": "对策"
+    },
+    {
+      "id": "B58",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "揭榜挂帅",
+      "domain": "科技创新",
+      "role": "对策"
+    },
+    {
+      "id": "B59",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "首试首用",
+      "domain": "科技创新",
+      "role": "对策"
+    },
+    {
+      "id": "B60",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "智慧应急",
+      "domain": "科技创新",
+      "role": "概念"
+    },
+    {
+      "id": "B61",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "场景应用",
+      "domain": "科技创新",
+      "role": "概念"
+    },
+    {
+      "id": "B62",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "资源化利用",
+      "domain": "科技创新",
+      "role": "对策"
+    },
+    {
+      "id": "B63",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "知识产权",
+      "domain": "法治建设",
+      "role": "概念"
+    },
+    {
+      "id": "B64",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "强制报告制度",
+      "domain": "法治建设",
+      "role": "概念"
+    },
+    {
+      "id": "B65",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "复合型人才",
+      "domain": "法治建设",
+      "role": "概念"
+    },
+    {
+      "id": "B66",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "小快灵立法",
+      "domain": "法治建设",
+      "role": "概念"
+    },
+    {
+      "id": "B67",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "合法性",
+      "domain": "法治建设",
+      "role": "概念"
+    },
+    {
+      "id": "B68",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "全程网办",
+      "domain": "法治建设",
+      "role": "对策"
+    },
+    {
+      "id": "B69",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "依法自治",
+      "domain": "法治建设",
+      "role": "概念"
+    },
+    {
+      "id": "B70",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "协调性",
+      "domain": "法治建设",
+      "role": "概念"
+    },
+    {
+      "id": "B71",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "区域协同",
+      "domain": "生态文明",
+      "role": "概念"
+    },
+    {
+      "id": "B72",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "三水统筹",
+      "domain": "生态文明",
+      "role": "概念"
+    },
+    {
+      "id": "B73",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "林业碳汇",
+      "domain": "生态文明",
+      "role": "概念"
+    },
+    {
+      "id": "B74",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "社会参与",
+      "domain": "生态文明",
+      "role": "概念"
+    },
+    {
+      "id": "B75",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "生态安全屏障",
+      "domain": "生态文明",
+      "role": "概念"
+    },
+    {
+      "id": "B76",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "全过程人民民主",
+      "domain": "党建作风",
+      "role": "概念"
+    },
+    {
+      "id": "B77",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "增强党性",
+      "domain": "党建作风",
+      "role": "对策"
+    },
+    {
+      "id": "B78",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "作风建设",
+      "domain": "党建作风",
+      "role": "概念"
+    },
+    {
+      "id": "B79",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "调查研究",
+      "domain": "综合",
+      "role": "对策"
+    },
+    {
+      "id": "B80",
+      "type": "精准选词",
+      "mode": "single",
+      "card_term": "中国式现代化",
+      "domain": "综合",
+      "role": "概念"
+    },
+    {
+      "id": "C1",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "全产业链",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "C2",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "消费场景",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "C3",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "产业生态",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "C4",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "产业融合",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "C5",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "消费升级",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "C6",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "新兴产业",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "C7",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "未来产业",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "C8",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "绿色低碳转型",
+      "domain": "经济发展",
+      "role": "对策"
+    },
+    {
+      "id": "C9",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "绿色发展",
+      "domain": "经济发展",
+      "role": "理念"
+    },
+    {
+      "id": "C10",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "产业转型升级",
+      "domain": "经济发展",
+      "role": "对策"
+    },
+    {
+      "id": "C11",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "农文旅融合",
+      "domain": "经济发展",
+      "role": "对策"
+    },
+    {
+      "id": "C12",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "要素市场化配置",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "C13",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "产业集聚",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "C14",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "现代化产业体系",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "C15",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "产业链供应链",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "C16",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "压实责任",
+      "domain": "政府治理",
+      "role": "对策"
+    },
+    {
+      "id": "C17",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "长效机制",
+      "domain": "政府治理",
+      "role": "概念"
+    },
+    {
+      "id": "C18",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "协同治理",
+      "domain": "政府治理",
+      "role": "概念"
+    },
+    {
+      "id": "C19",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "人工智能治理",
+      "domain": "政府治理",
+      "role": "概念"
+    },
+    {
+      "id": "C20",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "基层治理",
+      "domain": "基层治理",
+      "role": "概念"
+    },
+    {
+      "id": "C21",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "多元共治",
+      "domain": "基层治理",
+      "role": "概念"
+    },
+    {
+      "id": "C22",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "造血能力",
+      "domain": "基层治理",
+      "role": "概念"
+    },
+    {
+      "id": "C23",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "粮食安全",
+      "domain": "民生保障",
+      "role": "概念"
+    },
+    {
+      "id": "C24",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "民心工程",
+      "domain": "民生保障",
+      "role": "概念"
+    },
+    {
+      "id": "C25",
+      "type": "词族边界",
+      "mode": "single",
+      "card_term": "统筹发展和安全",
+      "domain": "民生保障",
+      "role": "理念"
+    },
+    {
+      "id": "C26",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "就近就医",
+      "domain": "民生保障",
+      "role": "对策"
+    },
+    {
+      "id": "C27",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "高水平对外开放",
+      "domain": "城乡发展",
+      "role": "概念"
+    },
+    {
+      "id": "C28",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "老有所为",
+      "domain": "城乡发展",
+      "role": "理念"
+    },
+    {
+      "id": "C29",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "城乡融合发展",
+      "domain": "城乡发展",
+      "role": "对策"
+    },
+    {
+      "id": "C30",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "实地走访",
+      "domain": "城乡发展",
+      "role": "对策"
+    },
+    {
+      "id": "C31",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "协同育人",
+      "domain": "文化建设",
+      "role": "理念"
+    },
+    {
+      "id": "C32",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "文化认同",
+      "domain": "文化建设",
+      "role": "概念"
+    },
+    {
+      "id": "C33",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "保护传承",
+      "domain": "文化建设",
+      "role": "对策"
+    },
+    {
+      "id": "C34",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "活化利用",
+      "domain": "文化建设",
+      "role": "对策"
+    },
+    {
+      "id": "C35",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "新质生产力",
+      "domain": "科技创新",
+      "role": "概念"
+    },
+    {
+      "id": "C36",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "高质量发展",
+      "domain": "科技创新",
+      "role": "理念"
+    },
+    {
+      "id": "C37",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "协同攻关",
+      "domain": "科技创新",
+      "role": "对策"
+    },
+    {
+      "id": "C38",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "要素流动",
+      "domain": "科技创新",
+      "role": "概念"
+    },
+    {
+      "id": "C39",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "数字化改造",
+      "domain": "科技创新",
+      "role": "对策"
+    },
+    {
+      "id": "C40",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "数字素养",
+      "domain": "科技创新",
+      "role": "概念"
+    },
+    {
+      "id": "C41",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "协同创新",
+      "domain": "科技创新",
+      "role": "概念"
+    },
+    {
+      "id": "C42",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "依法应急",
+      "domain": "法治建设",
+      "role": "理念"
+    },
+    {
+      "id": "C43",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "部门联动",
+      "domain": "法治建设",
+      "role": "对策"
+    },
+    {
+      "id": "C44",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "法律援助",
+      "domain": "法治建设",
+      "role": "对策"
+    },
+    {
+      "id": "C45",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "公共法律服务",
+      "domain": "法治建设",
+      "role": "概念"
+    },
+    {
+      "id": "C46",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "全民守法",
+      "domain": "法治建设",
+      "role": "理念"
+    },
+    {
+      "id": "C47",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "严格执法",
+      "domain": "法治建设",
+      "role": "理念"
+    },
+    {
+      "id": "C48",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "规范执法",
+      "domain": "法治建设",
+      "role": "理念"
+    },
+    {
+      "id": "C49",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "法治素养",
+      "domain": "法治建设",
+      "role": "概念"
+    },
+    {
+      "id": "C50",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "绿色化转型",
+      "domain": "生态文明",
+      "role": "对策"
+    },
+    {
+      "id": "C51",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "低碳经济",
+      "domain": "生态文明",
+      "role": "概念"
+    },
+    {
+      "id": "C52",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "循环经济",
+      "domain": "生态文明",
+      "role": "概念"
+    },
+    {
+      "id": "C53",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "可持续发展",
+      "domain": "生态文明",
+      "role": "理念"
+    },
+    {
+      "id": "C54",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "全面从严治党",
+      "domain": "党建作风",
+      "role": "理念"
+    },
+    {
+      "id": "C55",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "持之以恒",
+      "domain": "党建作风",
+      "role": "理念"
+    },
+    {
+      "id": "C56",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "从严治吏",
+      "domain": "党建作风",
+      "role": "理念"
+    },
+    {
+      "id": "C57",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "政治监督",
+      "domain": "党建作风",
+      "role": "概念"
+    },
+    {
+      "id": "C58",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "爱岗敬业",
+      "domain": "思想认识",
+      "role": "理念"
+    },
+    {
+      "id": "C59",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "使命担当",
+      "domain": "思想认识",
+      "role": "理念"
+    },
+    {
+      "id": "C60",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "无私奉献",
+      "domain": "思想认识",
+      "role": "理念"
+    },
+    {
+      "id": "C61",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "开拓创新",
+      "domain": "思想认识",
+      "role": "理念"
+    },
+    {
+      "id": "C62",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "家风优良",
+      "domain": "思想认识",
+      "role": "概念"
+    },
+    {
+      "id": "C63",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "提质增效",
+      "domain": "综合",
+      "role": "对策"
+    },
+    {
+      "id": "C64",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "实事求是",
+      "domain": "综合",
+      "role": "理念"
+    },
+    {
+      "id": "C65",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "正确政绩观",
+      "domain": "综合",
+      "role": "理念"
+    },
+    {
+      "id": "C66",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "多式联运",
+      "domain": "综合",
+      "role": "概念"
+    },
+    {
+      "id": "C67",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "久久为功",
+      "domain": "综合",
+      "role": "理念"
+    },
+    {
+      "id": "C68",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "标本兼治",
+      "domain": "综合",
+      "role": "理念"
+    },
+    {
+      "id": "C69",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "多网协同",
+      "domain": "综合",
+      "role": "概念"
+    },
+    {
+      "id": "C70",
+      "type": "词族边界",
+      "mode": "match",
+      "card_term": "公开征求意见",
+      "domain": "综合",
+      "role": "对策"
+    },
+    {
+      "id": "D1",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "产业集群",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "D2",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "共同富裕",
+      "domain": "经济发展",
+      "role": "理念"
+    },
+    {
+      "id": "D3",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "营商环境",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "D4",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "一站式服务",
+      "domain": "经济发展",
+      "role": "对策"
+    },
+    {
+      "id": "D5",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "功能互补",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "D6",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "先进制造业",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "D7",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "高水平开放",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "D8",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "全国统一大市场",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "D9",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "扩大内需战略",
+      "domain": "经济发展",
+      "role": "概念"
+    },
+    {
+      "id": "D10",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "人民至上",
+      "domain": "政府治理",
+      "role": "理念"
+    },
+    {
+      "id": "D11",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "依规治党",
+      "domain": "政府治理",
+      "role": "理念"
+    },
+    {
+      "id": "D12",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "权责边界",
+      "domain": "政府治理",
+      "role": "概念"
+    },
+    {
+      "id": "D13",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "公开透明",
+      "domain": "政府治理",
+      "role": "理念"
+    },
+    {
+      "id": "D14",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "共建共享",
+      "domain": "政府治理",
+      "role": "理念"
+    },
+    {
+      "id": "D15",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "系统治理",
+      "domain": "政府治理",
+      "role": "理念"
+    },
+    {
+      "id": "D16",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "绣花功夫",
+      "domain": "政府治理",
+      "role": "理念"
+    },
+    {
+      "id": "D17",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "知行合一",
+      "domain": "基层治理",
+      "role": "理念"
+    },
+    {
+      "id": "D18",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "共建共治共享",
+      "domain": "基层治理",
+      "role": "理念"
+    },
+    {
+      "id": "D19",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "量力而行",
+      "domain": "基层治理",
+      "role": "理念"
+    },
+    {
+      "id": "D20",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "医者仁心",
+      "domain": "民生保障",
+      "role": "理念"
+    },
+    {
+      "id": "D21",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "安全韧性",
+      "domain": "民生保障",
+      "role": "概念"
+    },
+    {
+      "id": "D22",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "底线思维",
+      "domain": "民生保障",
+      "role": "理念"
+    },
+    {
+      "id": "D23",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "民生实事",
+      "domain": "民生保障",
+      "role": "概念"
+    },
+    {
+      "id": "D24",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "儿童优先原则",
+      "domain": "民生保障",
+      "role": "理念"
+    },
+    {
+      "id": "D25",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "居住人员超标",
+      "domain": "民生保障",
+      "role": "问题"
+    },
+    {
+      "id": "D26",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "缺乏环保意识",
+      "domain": "民生保障",
+      "role": "问题"
+    },
+    {
+      "id": "D27",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "入园贵",
+      "domain": "民生保障",
+      "role": "问题"
+    },
+    {
+      "id": "D28",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "人口老龄化严重",
+      "domain": "民生保障",
+      "role": "问题"
+    },
+    {
+      "id": "D29",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "互联互通",
+      "domain": "城乡发展",
+      "role": "概念"
+    },
+    {
+      "id": "D30",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "协同联动",
+      "domain": "城乡发展",
+      "role": "对策"
+    },
+    {
+      "id": "D31",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "城乡融合",
+      "domain": "城乡发展",
+      "role": "概念"
+    },
+    {
+      "id": "D32",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "一体化融合",
+      "domain": "城乡发展",
+      "role": "对策"
+    },
+    {
+      "id": "D33",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "城乡双向流通",
+      "domain": "城乡发展",
+      "role": "概念"
+    },
+    {
+      "id": "D34",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "差异化发展",
+      "domain": "城乡发展",
+      "role": "理念"
+    },
+    {
+      "id": "D35",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "交通设施",
+      "domain": "城乡发展",
+      "role": "概念"
+    },
+    {
+      "id": "D36",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "产业扶贫",
+      "domain": "城乡发展",
+      "role": "概念"
+    },
+    {
+      "id": "D37",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "人才流失",
+      "domain": "城乡发展",
+      "role": "问题"
+    },
+    {
+      "id": "D38",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "全生命周期管理",
+      "domain": "城乡发展",
+      "role": "概念"
+    },
+    {
+      "id": "D39",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "乡村环境恶劣",
+      "domain": "城乡发展",
+      "role": "问题"
+    },
+    {
+      "id": "D40",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "教育公平",
+      "domain": "文化建设",
+      "role": "理念"
+    },
+    {
+      "id": "D41",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "文化浸润",
+      "domain": "文化建设",
+      "role": "理念"
+    },
+    {
+      "id": "D42",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "大思政课",
+      "domain": "文化建设",
+      "role": "概念"
+    },
+    {
+      "id": "D43",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "文化主体性",
+      "domain": "文化建设",
+      "role": "理念"
+    },
+    {
+      "id": "D44",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "以文化人",
+      "domain": "文化建设",
+      "role": "理念"
+    },
+    {
+      "id": "D45",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "守正创新",
+      "domain": "科技创新",
+      "role": "理念"
+    },
+    {
+      "id": "D46",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "科技成果转化",
+      "domain": "科技创新",
+      "role": "对策"
+    },
+    {
+      "id": "D47",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "数字鸿沟",
+      "domain": "科技创新",
+      "role": "问题"
+    },
+    {
+      "id": "D48",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "科技自立自强",
+      "domain": "科技创新",
+      "role": "理念"
+    },
+    {
+      "id": "D49",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "智能制造",
+      "domain": "科技创新",
+      "role": "概念"
+    },
+    {
+      "id": "D50",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "乡规民约",
+      "domain": "法治建设",
+      "role": "概念"
+    },
+    {
+      "id": "D51",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "倾听民意",
+      "domain": "法治建设",
+      "role": "对策"
+    },
+    {
+      "id": "D52",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "多头管理",
+      "domain": "法治建设",
+      "role": "问题"
+    },
+    {
+      "id": "D53",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "行政复议",
+      "domain": "法治建设",
+      "role": "概念"
+    },
+    {
+      "id": "D54",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "生态红利",
+      "domain": "生态文明",
+      "role": "概念"
+    },
+    {
+      "id": "D55",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "双碳战略",
+      "domain": "生态文明",
+      "role": "概念"
+    },
+    {
+      "id": "D56",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "农村面源污染",
+      "domain": "生态文明",
+      "role": "问题"
+    },
+    {
+      "id": "D57",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "考核评价",
+      "domain": "党建作风",
+      "role": "对策"
+    },
+    {
+      "id": "D58",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "党性修养",
+      "domain": "党建作风",
+      "role": "概念"
+    },
+    {
+      "id": "D59",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "家庭家教家风",
+      "domain": "党建作风",
+      "role": "概念"
+    },
+    {
+      "id": "D60",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "容错纠错",
+      "domain": "党建作风",
+      "role": "对策"
+    },
+    {
+      "id": "D61",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "党的自我革命",
+      "domain": "党建作风",
+      "role": "理念"
+    },
+    {
+      "id": "D62",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "面子工程",
+      "domain": "思想认识",
+      "role": "问题"
+    },
+    {
+      "id": "D63",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "唯经济论",
+      "domain": "思想认识",
+      "role": "问题"
+    },
+    {
+      "id": "D64",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "忽视长远利益",
+      "domain": "思想认识",
+      "role": "问题"
+    },
+    {
+      "id": "D65",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "守住底线",
+      "domain": "思想认识",
+      "role": "理念"
+    },
+    {
+      "id": "D66",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "错误政绩观",
+      "domain": "思想认识",
+      "role": "问题"
+    },
+    {
+      "id": "D67",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "立德树人",
+      "domain": "综合",
+      "role": "理念"
+    },
+    {
+      "id": "D68",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "系统集成",
+      "domain": "综合",
+      "role": "理念"
+    },
+    {
+      "id": "D69",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "平急两用",
+      "domain": "综合",
+      "role": "概念"
+    },
+    {
+      "id": "D70",
+      "type": "错用诊断",
+      "mode": "single",
+      "card_term": "因材施教",
+      "domain": "综合",
+      "role": "理念"
+    }
+  ]
+}

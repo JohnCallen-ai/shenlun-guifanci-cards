@@ -1,243 +1,198 @@
 package com.shenlun.cards;
 
 import android.app.Activity;
-import android.app.AlertDialog;
-import android.content.DialogInterface;
+import android.content.ClipData;
+import android.content.ClipboardManager;
+import android.content.Context;
 import android.content.Intent;
 import android.graphics.Color;
 import android.net.Uri;
 import android.os.Bundle;
-import android.text.InputType;
-import android.view.Gravity;
 import android.view.ViewGroup;
-import android.widget.EditText;
-import android.widget.LinearLayout;
-import android.widget.ScrollView;
+import android.webkit.JavascriptInterface;
+import android.webkit.ValueCallback;
+import android.webkit.WebChromeClient;
+import android.webkit.WebSettings;
+import android.webkit.WebView;
+import android.webkit.WebViewClient;
+import android.widget.FrameLayout;
 import android.widget.Toast;
 
-import java.io.BufferedReader;
-import java.io.InputStream;
-import java.io.InputStreamReader;
-import java.io.OutputStream;
-import java.text.SimpleDateFormat;
-import java.util.Date;
-import java.util.Locale;
+import java.io.File;
+import java.io.FileOutputStream;
+import java.io.OutputStreamWriter;
+import java.nio.charset.Charset;
 
-public class MainActivity extends Activity implements DialogInterface.OnClickListener {
-    private static final int REQ_IMPORT_LIB = 101;
-    private static final int REQ_EXPORT_LIB = 102;
-    private static final int REQ_IMPORT_SAVE = 103;
-    private static final int REQ_EXPORT_SAVE = 104;
-
-    private GameView game;
-    private String pendingExportContent = "";
-    private int dialogMode = 0;
-    private EditText[] dialogFields = null;
-
-    public void onClick(DialogInterface d, int which) {
-        if (dialogFields == null) return;
-        if (dialogMode == 1) {
-            String err = game.addCustomFromParts(dialogFields[0].getText().toString(), dialogFields[1].getText().toString(),
-                    dialogFields[2].getText().toString(), dialogFields[3].getText().toString(), dialogFields[4].getText().toString());
-            if (err != null) toast(err);
-            else {
-                toast("已加入「我的词库」，不进入官方抽卡池");
-                game.invalidate();
-            }
-        } else if (dialogMode == 2) {
-            toast(game.importBatchCore(dialogFields[0].getText().toString()));
-            game.invalidate();
-        } else if (dialogMode == 3) {
-            if (which == DialogInterface.BUTTON_NEUTRAL) game.setSearch("");
-            else game.setSearch(dialogFields[0].getText().toString());
-            game.invalidate();
-        }
-    }
+/**
+ * 申论规范词抽卡 v5 · Android 外壳
+ * 使用内置 WebView 加载 assets/index.html（单文件离线应用），
+ * 提供本地存档（localStorage）、剪贴板备份、应用目录文件保存与文件选择恢复。
+ */
+public class MainActivity extends Activity {
+    private WebView webView;
+    private ValueCallback<Uri[]> fileCallback;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        try {
-            getWindow().setStatusBarColor(Color.rgb(17, 43, 38));
-            getWindow().setNavigationBarColor(Color.rgb(244, 237, 222));
-        } catch (Throwable ignored) { }
-        game = new GameView(this);
-        setContentView(game);
-        game.start();
+        if (getWindow() != null) {
+            getWindow().setStatusBarColor(Color.rgb(11, 44, 47));
+            getWindow().setNavigationBarColor(Color.rgb(11, 44, 47));
+        }
+        webView = new WebView(this);
+        webView.setBackgroundColor(Color.rgb(11, 44, 47));
+        webView.setOverScrollMode(WebView.OVER_SCROLL_NEVER);
+        FrameLayout root = new FrameLayout(this);
+        root.setBackgroundColor(Color.rgb(11, 44, 47));
+        root.addView(webView, new FrameLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+        setContentView(root);
+
+        WebSettings ws = webView.getSettings();
+        ws.setJavaScriptEnabled(true);
+        ws.setDomStorageEnabled(true);
+        ws.setDatabaseEnabled(true);
+        ws.setAllowFileAccess(true);
+        ws.setAllowContentAccess(true);
+        ws.setAllowFileAccessFromFileURLs(true);
+        ws.setAllowUniversalAccessFromFileURLs(true);
+        ws.setUseWideViewPort(true);
+        ws.setLoadWithOverviewMode(false);
+        ws.setSupportZoom(false);
+        ws.setBuiltInZoomControls(false);
+        ws.setDisplayZoomControls(false);
+        ws.setMediaPlaybackRequiresUserGesture(false);
+        ws.setTextZoom(100);
+        ws.setCacheMode(WebSettings.LOAD_DEFAULT);
+
+        webView.addJavascriptInterface(new NativeBridge(), "SlNative");
+        webView.setWebViewClient(new WebViewClient());
+        webView.setWebChromeClient(new WebChromeClient() {
+            @Override
+            public boolean onShowFileChooser(WebView view, ValueCallback<Uri[]> callback,
+                                             FileChooserParams params) {
+                if (fileCallback != null) {
+                    fileCallback.onReceiveValue(null);
+                }
+                fileCallback = callback;
+                try {
+                    Intent intent = params.createIntent();
+                    startActivityForResult(intent, 1001);
+                    return true;
+                } catch (Exception e) {
+                    fileCallback = null;
+                    Toast.makeText(MainActivity.this, "无法打开文件选择器", Toast.LENGTH_SHORT).show();
+                    return false;
+                }
+            }
+        });
+        WebView.setWebContentsDebuggingEnabled(true);
+        webView.loadUrl("file:///android_asset/index.html");
     }
 
-    @Override
-    protected void onDestroy() {
-        if (game != null) game.shutdown();
-        super.onDestroy();
-    }
+    public class NativeBridge {
+        @JavascriptInterface
+        public void copyText(final String text) {
+            runOnUiThread(new Runnable() {
+                @Override
+                public void run() {
+                    try {
+                        ClipboardManager cm = (ClipboardManager) getSystemService(Context.CLIPBOARD_SERVICE);
+                        if (cm != null) {
+                            cm.setPrimaryClip(ClipData.newPlainText("申论规范词进度备份", text));
+                        }
+                    } catch (Exception ignored) {
+                    }
+                }
+            });
+        }
 
-    @Override
-    public void onBackPressed() {
-        if (game != null && game.handleBack()) return;
-        super.onBackPressed();
+        @JavascriptInterface
+        public String saveFile(String filename, String content) {
+            try {
+                File dir = getExternalFilesDir(android.os.Environment.DIRECTORY_DOCUMENTS);
+                if (dir == null) dir = new File(getFilesDir(), "backup");
+                if (!dir.exists()) dir.mkdirs();
+                String safe = filename == null ? "backup.json" : filename.replaceAll("[\\\\/:*?\"<>|]", "_");
+                File out = new File(dir, safe);
+                FileOutputStream fos = new FileOutputStream(out);
+                try {
+                    OutputStreamWriter w = new OutputStreamWriter(fos, Charset.forName("UTF-8"));
+                    w.write(content == null ? "" : content);
+                    w.flush();
+                    w.close();
+                } finally {
+                    try { fos.close(); } catch (Exception ignored) { }
+                }
+                final String path = out.getAbsolutePath();
+                runOnUiThread(new Runnable() {
+                    @Override
+                    public void run() {
+                        Toast.makeText(MainActivity.this, "备份已保存到：\n" + path, Toast.LENGTH_LONG).show();
+                    }
+                });
+                return path;
+            } catch (Exception e) {
+                return "";
+            }
+        }
     }
 
     @Override
     protected void onActivityResult(int requestCode, int resultCode, Intent data) {
-        super.onActivityResult(requestCode, resultCode, data);
-        if (resultCode != RESULT_OK || data == null || data.getData() == null) return;
-        Uri uri = data.getData();
-        try {
-            if (requestCode == REQ_IMPORT_LIB) {
-                String text = readText(uri);
-                String msg;
-                String trimmed = text == null ? "" : text.trim();
-                if (trimmed.startsWith("{") || trimmed.startsWith("[")) msg = game.importJsonPack(trimmed);
-                else msg = game.importBatchCore(text);
-                toast(msg);
-            } else if (requestCode == REQ_EXPORT_LIB || requestCode == REQ_EXPORT_SAVE) {
-                writeText(uri, pendingExportContent == null ? "" : pendingExportContent);
-                toast("导出成功");
-            } else if (requestCode == REQ_IMPORT_SAVE) {
-                String text = readText(uri);
-                String msg = game.importSaveJson(text);
-                toast(msg);
+        if (requestCode == 1001) {
+            if (fileCallback != null) {
+                Uri[] result = null;
+                if (resultCode == RESULT_OK && data != null && data.getData() != null) {
+                    result = new Uri[]{data.getData()};
+                }
+                fileCallback.onReceiveValue(result);
+                fileCallback = null;
             }
-            game.invalidate();
-        } catch (Throwable ex) {
-            toast("操作失败：" + ex.getMessage());
+            return;
         }
+        super.onActivityResult(requestCode, resultCode, data);
     }
 
-    private String readText(Uri uri) throws Exception {
-        InputStream in = getContentResolver().openInputStream(uri);
-        if (in == null) throw new Exception("无法读取文件");
-        BufferedReader br = new BufferedReader(new InputStreamReader(in, "UTF-8"));
-        StringBuilder sb = new StringBuilder();
-        String line;
-        while ((line = br.readLine()) != null) sb.append(line).append('\n');
-        br.close();
-        return sb.toString();
+    @Override
+    public void onBackPressed() {
+        if (webView == null) {
+            super.onBackPressed();
+            return;
+        }
+        webView.evaluateJavascript("(window.slHandleBack && window.slHandleBack()) || false",
+                new ValueCallback<String>() {
+                    @Override
+                    public void onReceiveValue(String value) {
+                        if (!"true".equals(value)) {
+                            finish();
+                        }
+                    }
+                });
     }
 
-    private void writeText(Uri uri, String text) throws Exception {
-        OutputStream out = getContentResolver().openOutputStream(uri);
-        if (out == null) throw new Exception("无法写入文件");
-        out.write(text.getBytes("UTF-8"));
-        out.flush();
-        out.close();
+    @Override
+    protected void onPause() {
+        if (webView != null) webView.onPause();
+        super.onPause();
     }
 
-    private void toast(String s) {
-        Toast.makeText(this, s, Toast.LENGTH_LONG).show();
+    @Override
+    protected void onResume() {
+        super.onResume();
+        if (webView != null) webView.onResume();
     }
 
-    private EditText makeEdit(String hint, String value, int inputType) {
-        EditText et = new EditText(this);
-        et.setHint(hint);
-        et.setText(value == null ? "" : value);
-        et.setInputType(inputType);
-        et.setTextSize(15);
-        return et;
-    }
-
-    public void showAddWordDialog(final GameView v) {
-        LinearLayout ll = new LinearLayout(this);
-        ll.setOrientation(LinearLayout.VERTICAL);
-        int pad = (int) (14 * getResources().getDisplayMetrics().density);
-        ll.setPadding(pad, pad, pad, pad);
-
-        final EditText etTerm = makeEdit("规范词（2-12字）", "", InputType.TYPE_CLASS_TEXT);
-        final EditText etDef = makeEdit("释义", "", InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_MULTI_LINE);
-        final EditText etScene = makeEdit("适用场景（选填）", "概括题、对策题、大作文", InputType.TYPE_CLASS_TEXT);
-        final EditText etDomain = makeEdit("主题域（选填）", "综合", InputType.TYPE_CLASS_TEXT);
-        final EditText etExample = makeEdit("例句/材料（选填）", "", InputType.TYPE_CLASS_TEXT);
-        ll.addView(etTerm);
-        ll.addView(etDef);
-        ll.addView(etScene);
-        ll.addView(etDomain);
-        ll.addView(etExample);
-
-        ScrollView sv = new ScrollView(this);
-        sv.addView(ll, new ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
-
-        AlertDialog.Builder b = new AlertDialog.Builder(this);
-        b.setTitle("添加自定义词");
-        b.setView(sv);
-        dialogMode = 1;
-        dialogFields = new EditText[] { etTerm, etDef, etScene, etDomain, etExample };
-        b.setPositiveButton("添加", this);
-        b.setNegativeButton("取消", null);
-        b.show();
-    }
-
-    public void showBatchDialog(final GameView v) {
-        final EditText et = makeEdit("每行：规范词|释义|适用场景|主题域|例句", "", InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_MULTI_LINE);
-        et.setMinLines(6);
-        et.setGravity(Gravity.TOP | Gravity.START);
-        LinearLayout ll = new LinearLayout(this);
-        ll.setOrientation(LinearLayout.VERTICAL);
-        int pad = (int) (14 * getResources().getDisplayMetrics().density);
-        ll.setPadding(pad, pad, pad, pad);
-        ll.addView(et, new ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
-        ScrollView sv = new ScrollView(this);
-        sv.addView(ll);
-
-        AlertDialog.Builder b = new AlertDialog.Builder(this);
-        b.setTitle("批量粘贴导入");
-        b.setView(sv);
-        dialogMode = 2;
-        dialogFields = new EditText[] { et };
-        b.setPositiveButton("导入", this);
-        b.setNegativeButton("取消", null);
-        b.show();
-    }
-
-    public void showSearchDialog(final GameView v) {
-        final EditText et = makeEdit("输入规范词关键词", v.getSearch(), InputType.TYPE_CLASS_TEXT);
-        LinearLayout ll = new LinearLayout(this);
-        ll.setOrientation(LinearLayout.VERTICAL);
-        int pad = (int) (14 * getResources().getDisplayMetrics().density);
-        ll.setPadding(pad, pad, pad, pad);
-        ll.addView(et);
-
-        AlertDialog.Builder b = new AlertDialog.Builder(this);
-        b.setTitle("搜索词卡");
-        b.setView(ll);
-        dialogMode = 3;
-        dialogFields = new EditText[] { et };
-        b.setPositiveButton("搜索", this);
-        b.setNeutralButton("清除", this);
-        b.setNegativeButton("取消", null);
-        b.show();
-    }
-
-    public void pickLibraryFile() {
-        Intent i = new Intent(Intent.ACTION_OPEN_DOCUMENT);
-        i.addCategory(Intent.CATEGORY_OPENABLE);
-        i.setType("*/*");
-        startActivityForResult(i, REQ_IMPORT_LIB);
-    }
-
-    public void exportLibraryFile(String content) {
-        pendingExportContent = content;
-        Intent i = new Intent(Intent.ACTION_CREATE_DOCUMENT);
-        i.addCategory(Intent.CATEGORY_OPENABLE);
-        i.setType("application/json");
-        i.putExtra(Intent.EXTRA_TITLE, "我的规范词词库包.json");
-        startActivityForResult(i, REQ_EXPORT_LIB);
-    }
-
-    public void exportSaveFile(String content) {
-        pendingExportContent = content;
-        Intent i = new Intent(Intent.ACTION_CREATE_DOCUMENT);
-        i.addCategory(Intent.CATEGORY_OPENABLE);
-        i.setType("application/json");
-        String day = new SimpleDateFormat("yyyy-MM-dd", Locale.US).format(new Date());
-        i.putExtra(Intent.EXTRA_TITLE, "规范词抽卡存档-" + day + ".json");
-        startActivityForResult(i, REQ_EXPORT_SAVE);
-    }
-
-    public void pickSaveFile() {
-        Intent i = new Intent(Intent.ACTION_OPEN_DOCUMENT);
-        i.addCategory(Intent.CATEGORY_OPENABLE);
-        i.setType("*/*");
-        startActivityForResult(i, REQ_IMPORT_SAVE);
+    @Override
+    protected void onDestroy() {
+        if (webView != null) {
+            webView.stopLoading();
+            webView.setWebChromeClient(null);
+            webView.setWebViewClient(null);
+            webView.removeJavascriptInterface("SlNative");
+            webView.destroy();
+            webView = null;
+        }
+        super.onDestroy();
     }
 }

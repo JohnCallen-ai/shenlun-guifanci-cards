@@ -1,93 +1,121 @@
 # 申论规范词 · 词卡图鉴
 
-> 1795 张规范词卡 + 709 组材料改写对照的抽卡学习工具 · Windows / Android / fnOS 三端实现 · AGPL-3.0
+> 300 个核心规范词 · 300 道应用题 · R / SR / SSR 同级卡包 · 艾宾浩斯复习 · Windows / Android / fnOS 三端 · AGPL-3.0
 
-独立版规范词抽卡学习工具，词库来自三源洗库：现有 841 条、Firefly 原始库（count≥5 的 831 条）、`Jiushuself/exam-hub` 的 `04申论规范词.md` 人工对照表。最终主卡池 **1795 张规范词卡 + 709 组材料→规范表达对照**。
+独立版规范词抽卡学习工具 v5。正式版前端已从 v4.1 已认可卡包 UI 增量改造而来，三端统一内置同一份离线单文件应用 `build/release/index.html`。
 
 ## 界面截图
 
-| 抽卡开包 | 金卡详情 |
+| 首页 · 3D 卡包 | 开包揭晓 · 中性墨水屏词卡 |
 | --- | --- |
-| ![抽卡开包](docs/screenshots/01-pack.png) | ![金卡详情](docs/screenshots/02-gold-detail.png) |
+| ![首页](docs/screenshots/01-home.png) | ![开包揭晓](docs/screenshots/02-reveal.png) |
 
-| 词卡图鉴 | 词义速配 | 材料改写 |
-| --- | --- | --- |
-| ![词卡图鉴](docs/screenshots/03-collection.png) | ![词义速配](docs/screenshots/04-quiz.png) | ![材料改写](docs/screenshots/05-rewrite.png) |
+| 词卡图鉴 | 进度备份与恢复 |
+| --- | --- |
+| ![词卡图鉴](docs/screenshots/03-dex.png) | ![进度备份](docs/screenshots/04-backup.png) |
+
+## 下载
+
+- GitHub Releases（Windows exe / Android APK / fnOS FPK）：<https://github.com/JohnCallen-ai/shenlun-guifanci-cards/releases/latest>
+- 仓库内 `dist/` 同步存放三端构建产物。
+
+## 当前版本要点
+
+- **核心词池**：300 个核心规范词，按领域轮转分为 R / SR / SSR 各 100 张；每日记忆包只从这 300 个核心词里抽。
+- **卡包同级**：蓝卡包只出 R 卡、紫卡包只出 SR 卡、金卡包只出 SSR 卡，绝不混装；卡包保留 100bcards 风格彩色贴图、撕封光弧与粒子特效；墨水屏词卡统一中性灰绿，不按稀有度配色。
+- **记忆规则**：每日新学上限 5 张、每日复习上限 20 条、每日可补领卡包上限 3 包；10 级艾宾浩斯间隔（5 分钟 / 30 分钟 / 12 小时 / 1 天 / 2 天 / 4 天 / 7 天 / 15 天 / 30 天 / 60 天）。
+- **学习与复习**：开包 → 逐张看用法卡并自评；到期复习先做关联应用题（单选 231 道 + 四组配对 69 道），提交后看解析和用法卡再自评；答错回到 1 级。
+- **题库**：300 道应用题（A 改稿升格 80 / B 精准选词 80 / C 词族边界 70 / D 错用诊断 70），15 个独立子任务逐题核验，300/300 通过。
+- **数据与备份**：进度存本机；已抽词卡按卡包持久化并可反复回看；新增“词卡图鉴”“我的词库”“进度备份”（复制备份、下载 JSON、选择备份文件恢复）。备份包含库存、每日领取、已抽词卡、待学习队列与复习记录。
+- **与原口径的差异**：v5 独立版聚焦 300 核心词记忆闭环；旧版“词义速配 / 材料改写”大题库未并入本版，“我的词库”保留为独立的 300 词外自定义词记录，不进入每日记忆抽卡。
 
 ## 目录与交付形态
 
 | 路径 / 产物 | 形态 | 说明 |
 | --- | --- | --- |
-| `src/Program.cs` | Windows 源码 | C# / .NET Framework 4.x WinForms 自绘原生窗口程序，词库内嵌 |
-| `android/` | Android 源码 | 纯 Java 自定义 View，无 WebView；minSdk 23 / targetSdk 35 |
-| `fpk/com.shenlun.cards/` | fnOS FPK 源码 | fnpack 打包的普通应用：Python3 静态服务 + H5 界面，端口 8787 |
-| `dist/规范词抽卡.exe` | Windows 产物 | 单文件原生窗口程序，词库内嵌，双击即用 |
-| `dist/规范词抽卡.apk` | Android 产物 | 纯 Java 自定义 View，无 WebView；minSdk 23 / targetSdk 35；debug 签名 |
-| `dist/规范词抽卡.fpk` | fnOS 产物 | fnpack 打包的普通应用：Python3 静态服务 + H5 界面，桌面图标启动，端口 8787 |
-| `data/library.json` | 词库源数据 | 1795 条 terms + 709 条 expressions |
-| `data/legacy_local_terms.json` | 洗库剔除记录 | 109 条旧地方/口号类词条 |
-| `data/wash_report.md` | 洗库报告 | 去重、分级、主题域分布统计 |
-
-## 词库来源与洗库结果
-
-- 现有库保留 732 条；从 841 条中剔除 109 条地方口号/低适配词（存于 `legacy_local_terms.json`）。
-- Firefly 原始库：保留 count≥5 的 831 条，去重后新增 310 条（`source_type=firefly`）。
-- `Jiushuself/exam-hub` 的 `04申论规范词.md`：709 组材料→规范表达对照，去重后新增 753 条规范词（`source_type=curated`），同时 709 组进入「材料改写」题库。
-- 主卡池：1795 条，质量优先，落在 1500–1800 目标区间。
-  - 稀有度：金 269 / 紫 628 / 蓝 898。
-  - 主题域：经济发展 355、综合 279、政府治理 267、民生保障 182、城乡发展 150、文化建设 131、科技创新 121、法治建设 113、生态文明 72、基层治理 54、思想认识 39、党建作风 32。
-
-## 规则
-
-- **抽卡**：每包 5 张；蓝 70% / 紫 25% / 金 5%；每包至少 1 紫；连续 5 包未出金，下一包必金；同包内不重复词条。
-- **卡包**：
-  - 日课包：每天免费 1 次。
-  - 主题包：消耗 1 墨引，严格限定所选主题域，不跨域补卡（该域无金卡时金卡降级为紫/蓝）。
-  - 新词包：消耗 1 墨引，只出 `curated` / `firefly` 新增词（1063 张），不跨来源补卡。
-- **初始资源**：3 墨引、0 墨屑。
-- **重复卡**：自动转墨屑，蓝 5 / 紫 20 / 金 80。
-- **图鉴合成**：未拥有卡可用墨屑合成：蓝 25 / 紫 120 / 金 400。
-- **今日心愿**：每日可指定 1 张未拥有的金卡；抽到金卡时有 50% 概率命中该心愿。
-- **词义速配 / 材料改写**：答对 +1 墨引，两类合计每日上限 5 墨引。
-- **我的词库**：自定义词独立于官方 1795 张卡池，不影响官方图鉴与保底；会进入词义速配题库。
-  - 手动添加：规范词 2–12 字、释义必填，官方库/我的词库内去重。
-  - 批量导入：每行一条，`规范词 | 释义 | 适用题型 | 主题域 | 示例`；支持竖线、全角竖线、制表符、逗号（含引号字段），首行表头自动跳过。
-  - 可导出/导入我的词库 JSON；可备份/恢复完整进度。
+| `build/release/index.html` | 发布源 | 正式版单文件离线前端（约 724 KB），三端共用 |
+| `规范词抽卡.exe` | Windows 产物 | 单文件 exe（约 1.54 MB），内嵌 WebView2 控件、加载器与 HTML；依赖系统 WebView2 Runtime |
+| `规范词抽卡.apk` | Android 产物 | WebView 外壳 + 内置离线 HTML；minSdk 23 / target 35；debug 签名（约 209 KB） |
+| `规范词抽卡.fpk` | fnOS 产物 | `fnpack 1.3.4` 普通应用包 + Python3 静态服务 + 单文件 HTML；端口 8787；未签名本地调试包（约 244 KB） |
+| `scripts/build_release.py` | 构建脚本 | 以 `UI预览/规范词抽卡UI预览_v5.html` 为底稿生成正式版，去掉演示条、补持久化与图鉴/备份 |
+| `src/Program.cs` | Windows 源码 | C# .NET Framework 4.x WinForms + WebView2 外壳；旧原生自绘源码备份在 `src/Program_legacy_native.cs.bak` |
+| `android/` | Android 源码 | `MainActivity.java` 为 WebView 外壳；旧原生自定义 View 源码备份在 `*.java.bak` |
+| `fpk/com.shenlun.cards/` | fnOS FPK 源码 | `manifest`、`app/server.py`、`app/ui/index.html`、`cmd/main` 等 |
+| `data/library.json` | 词库源数据 | 1685 词条 / 709 表达（version 1.2.0），供用法卡溯源与“卡外词”核验 |
+| `data/usage_cards_300.json` | 用法卡 | 300 张核心词用法卡（规范句、搭配、错用反例、边界提示等） |
+| `应用题300/申论规范词_应用题300道_v1.json` | 题库 | 300 道应用题；另含 `.md` 可读版、题目用法卡对照表、核验结论与核验报告 |
+| `docs/每日记忆卡包与艾宾浩斯复习规则_v1.md` | 规则文档 | 10 级间隔、阶段推进、存档 schema 与测试向量 |
+| `tools/webview2/` | 构建依赖 | Microsoft.Web.WebView2 1.0.2903.40 NuGet 包（已下载解压） |
 
 ## 各端说明
 
 ### Windows exe
 
-- 实际技术栈为 **C# .NET Framework 4.x WinForms**（自绘界面、原生窗口），不是原计划的 Rust egui：本机无 Rust 工具链，rust-lang 与 rsproxy 下载均网络失败。
-- 已通过 35 项自动化功能测试（词库/日课包/主题包/新词包/保底/心愿/合成/重复墨屑/速配/改写每日奖励上限/自定义添加与去重/CSV 解析/存档读写等）与界面截图验收。
-- 存档位置：`%APPDATA%\ShenlunCards\save.json`。交付前已清空测试存档，首次启动为全新进度（3 墨引、0 墨屑）。
+- 单文件 exe 内嵌 WebView2 托管程序集（Core / WinForms）、`WebView2Loader.dll` 与 `index.html`；启动时把加载器与 HTML 解到 `%LOCALAPPDATA%\ShenlunCards\`，通过虚拟域名 `https://slcards.local/index.html` 加载，存档在 `%LOCALAPPDATA%\ShenlunCards\WebView2\`。
+- 已在本机启动实测：窗口标题“申论规范词 · 词卡图鉴”，v5 首页、3D 卡包与仓库正常渲染；本机 WebView2 Runtime 版本 159.0.4402.78。
+- 若目标电脑缺少 WebView2 Runtime，启动会提示安装；Windows 11 与较新 Windows 10 一般已自带。
 
 ### Android APK
 
-- 纯原生 Java 自定义 View 实现全部页面与逻辑，`library.json` 放在 assets 内。
-- 使用 debug 密钥签名（本地安装可用，非应用商店正式签名）。支持 Android 6.0+（API 23+）。
-- 支持 SAF 文件选择器导入/导出我的词库 JSON 与进度备份，存档在 SharedPreferences。
-- **未做实机/模拟器运行验证**：本机无 Android 设备与模拟器，仅完成编译、d8、aapt2 资源链接、zipalign、apksigner 校验。如安装或运行异常，请反馈具体现象后修正。
+- `MainActivity` 使用内置 WebView 加载 `file:///android_asset/index.html`，开启 DOM Storage 保存进度；提供 `SlNative` 桥：复制备份到剪贴板、保存备份 JSON 到应用外部文档目录（`Android/data/com.shenlun.cards/files/Documents/`）、文件选择器导入备份、返回键优先关闭弹层。
+- 使用 debug 密钥 `android/debug.keystore` 签名，仅本地安装可用；已通过 `apksigner verify`（v1/v2/v3 均通过）与 `aapt2 dump badging`（`versionName=2.0.0`、`minSdk 23`、`targetSdk 35`）。
+- **未做实机或模拟器运行验证**：本机无 Android 设备与模拟器，仅完成编译、DEX、资源链接、对齐、签名与前端一致性校验；如安装或运行异常，请反馈具体现象。
 
 ### fnOS FPK
 
-- 由官方 `fnpack 1.3.4` 打包（`fnpack build --nosign`），**未签名本地调试包**，适合手动安装测试；若系统要求签名或开发者证书，需按 fnOS 开发者文档签名后再上架/安装。
-- 包结构：`app.tgz`（`server.py` + `ui/` 静态前端与词库）、`cmd/main` 生命周期脚本、`manifest`、`config/privilege`、`config/resource`、`wizard/`、图标。
-- 启动方式：桌面入口打开 `http://<NAS地址>:8787/`；`cmd/main` 用系统 `python3`（或 `python`）启动 `server.py`，PID 存于 `${TRIM_PKGVAR}/app.pid`，端口 8787 固定。若 fnOS 无 Python3，需先安装或告知改用其他运行方式。
-- 前端为 H5（浏览器 localStorage 存进度），已通过 23 项 Node 自动化逻辑测试与本地 Python 服务冒烟测试；**未在真实 fnOS 设备上安装验证**（本机无 fnOS 环境），如应用中心安装或启动失败，请提供报错日志（`${TRIM_PKGVAR}/info.log` 或安装弹窗文字）。
+- `fnpack 1.3.4` 打包（`fnpack build --nosign`），**未签名本地调试包**；`cmd/main` 使用系统 `python3`（或 `python`）启动 `server.py`，端口 8787。
+- 前端为单文件 H5，进度存浏览器 `localStorage`；已通过本地 Python 服务冒烟测试（HTTP 200，页面标题、R/SR/SSR 文案、备份桥与内置文件哈希核对一致）。
+- **未在真实 fnOS 设备上安装验证**（本机无 fnOS 环境）；若应用中心安装或启动失败，请提供 `${TRIM_PKGVAR}/info.log` 或安装弹窗文字。
 
-## 开发与测试
+## 构建方法
 
-- Windows 编译：
-  ```
-  csc.exe /nologo /target:winexe /platform:x64 /codepage:65001 /out:规范词抽卡.exe ^
-    /r:System.Windows.Forms.dll /r:System.Drawing.dll /r:System.Web.Extensions.dll ^
-    /resource:data\library.json,library.json src\Program.cs
-  ```
-- Windows 自测：`tests/SelfTest.cs`（反射驱动，35 项 PASS，临时存档隔离）。
-- H5 自测：`node tests/h5_selftest.js`（23 项 PASS，使用本地词库与模拟 DOM/localStorage）。
-- Android 工程在 `android/`；构建工具缓存于 `tools/android/`；fnpack 在 `tools/fpk/fnpack.exe`。
-- FPK 工程源目录在 `fpk/com.shenlun.cards/`；打包前复制到纯英文路径运行 `fnpack build --nosign`（aapt2/fnpack 对中文路径兼容性差）。
+三端共用前端：
+
+```powershell
+C:\Python314\python.exe scripts\build_release.py
+# 输出 build\release\index.html，再复制到 fpk\com.shenlun.cards\app\ui\index.html 与 android\assets\index.html
+```
+
+Windows exe（在纯英文临时目录编译，避免 csc `/resource` 中文路径引号问题）：
+
+```powershell
+# 把 index.html、Core.dll、WinForms.dll、WebView2Loader.dll、Program.cs 放到 C:\Temp\slcards_exe_build
+C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /nologo /target:winexe /platform:x64 /codepage:65001 /out:cards.exe `
+  /r:System.Windows.Forms.dll /r:System.Drawing.dll /r:Core.dll /r:WinForms.dll `
+  /resource:index.html,app.index.html `
+  /resource:Core.dll,WebView2.Microsoft.Web.WebView2.Core.dll `
+  /resource:WinForms.dll,WebView2.Microsoft.Web.WebView2.WinForms.dll `
+  /resource:WebView2Loader.dll,WebView2Loader.dll Program.cs
+```
+
+Android APK（`d8` 与 `aapt2` 对中文路径不友好，需复制到纯英文临时目录；JDK 25 编译的匿名类会带 `MethodParameters` 属性导致旧 `d8` 报错，需用 `scripts/strip_method_parameters.py` 剥离后再转 DEX）：
+
+```powershell
+javac --release 8 -encoding UTF-8 -cp android.jar -d build\obj src\com\shenlun\cards\MainActivity.java
+python scripts\strip_method_parameters.py build\obj
+java -cp tools\android\bt\android-14\lib\d8.jar com.android.tools.r8.D8 --min-api 23 --lib android.jar --output build\dex <class 文件>
+aapt2 compile --dir res -o build\res.zip
+aapt2 link -o build\base.apk -I android.jar --manifest AndroidManifest.xml -R build\res.zip --auto-add-overlay -A assets --java build\gen
+# 把 build\dex\classes.dex 写入 base.apk 得 unsigned.apk
+zipalign -f -p 4 build\unsigned.apk build\aligned.apk
+java -jar tools\android\bt\android-14\lib\apksigner.jar sign --ks debug.keystore --ks-pass pass:android --key-pass pass:android --ks-key-alias androiddebugkey --out signed.apk build\aligned.apk
+```
+
+FPK：
+
+```powershell
+# 复制 fpk\com.shenlun.cards 到 C:\Temp\slcards_fpk_build\com.shenlun.cards
+cd C:\Temp\slcards_fpk_build\com.shenlun.cards
+E:\桌面\申论\规范词抽卡\tools\fpk\fnpack.exe build --nosign
+# 产物 com.shenlun.cards.fpk 复制回项目根目录 规范词抽卡.fpk
+```
+
+## 核验与限制
+
+- 300 道应用题：15 个独立核验子任务逐题核验，第一轮 0 阻断、41 条建议优化，返修后全部复核通过（300/300）。
+- 前端：Chrome 无头页检查通过（语法、控制台 0 报错、无破图）；手机 390×844 无横向溢出；领包、开包、回看、图鉴、备份弹层已冒烟验证。
+- 尚未回查申论真题原卷；词族边界题的区分度依赖材料关键词线索。
+- APK 与 FPK 均未在真实设备/系统上运行验收；exe 已完成本机启动与页面渲染验证。
 
 ## 许可证
 

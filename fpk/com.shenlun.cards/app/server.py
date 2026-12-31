@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""申论规范词抽卡 · fnOS 静态服务"""
+"""申论规范词抽卡 v5 · fnOS 静态服务（单文件离线前端）"""
 import http.server
 import os
 import socketserver
